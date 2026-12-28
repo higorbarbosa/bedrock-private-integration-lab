@@ -1,0 +1,1236 @@
+{
+  "network": {
+    "vpc": "vpc-028e5b65724870240",
+    "subnet": "subnet-0cb29be008ab270b8",
+    "interface": "vpce-07835f5394d3ae6d6",
+    "gateway": "vpce-0898ad120ecf4eac5",
+    "private_dns": true,
+    "ip": "10.76.1.40",
+    "routes": [
+      "10.76.0.0/16",
+      "pl-02cd2c6b"
+    ]
+  },
+  "before": {
+    "ip": "10.76.1.40",
+    "tcp": "OPEN",
+    "label": "DUPLICATE",
+    "model_ms": 337,
+    "tokens": 39,
+    "request": "a274dffc-da02-4d7b-b866-01b1eb1a6780",
+    "waits": []
+  },
+  "blocked": {
+    "ip": "10.76.1.40",
+    "tcp": "TIMEOUT"
+  },
+  "restored": {
+    "ip": "10.76.1.40",
+    "tcp": "OPEN",
+    "label": "DUPLICATE",
+    "model_ms": 320,
+    "tokens": 39,
+    "request": "9ab61aa4-184b-41f7-92f6-d0a7bf094970",
+    "waits": []
+  },
+  "tag": "1a62f2",
+  "started": 1798476359967,
+  "samples": [
+    [
+      4,
+      27,
+      2,
+      1
+    ],
+    [
+      6,
+      24,
+      2,
+      4
+    ],
+    [
+      8,
+      20,
+      1,
+      9
+    ],
+    [
+      10,
+      13,
+      2,
+      15
+    ],
+    [
+      12,
+      13,
+      2,
+      22
+    ],
+    [
+      14,
+      24,
+      2,
+      26
+    ],
+    [
+      16,
+      20,
+      1,
+      29
+    ]
+  ],
+  "bad": {
+    "status": 400
+  },
+  "xml": "<s:Envelope xmlns:s=\"http://schemas.xmlsoap.org/soap/envelope/\"><s:Body><Variance><Id>JV-1a62f2-00</Id><Expected>12000</Expected><Posted>24000</Posted><Note>Invoice was posted twice.</Note></Variance></s:Body></s:Envelope>",
+  "events": [
+    {
+      "status": 202,
+      "event": "2e359635-dd1d-a93b-7cff-3cb90b1afc50",
+      "detail": {
+        "id": "JV-1a62f2-00",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "retry",
+        "parse_us": 315,
+        "sent": 1798476361401
+      }
+    },
+    {
+      "status": 202,
+      "event": "e7768c2c-609a-9b62-5f78-f20fb873e73b",
+      "detail": {
+        "id": "JV-1a62f2-01",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 354,
+        "sent": 1798476362801
+      }
+    },
+    {
+      "status": 202,
+      "event": "8f8e23c6-b363-ac28-3bc7-cecfd9ac058d",
+      "detail": {
+        "id": "JV-1a62f2-02",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 340,
+        "sent": 1798476362790
+      }
+    },
+    {
+      "status": 202,
+      "event": "037c30e8-48b9-aed5-39c7-7868179920c4",
+      "detail": {
+        "id": "JV-1a62f2-03",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 342,
+        "sent": 1798476362802
+      }
+    },
+    {
+      "status": 202,
+      "event": "4eeece0e-e5d5-a44d-76fd-3bd02a7e7ac6",
+      "detail": {
+        "id": "JV-1a62f2-04",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 350,
+        "sent": 1798476362799
+      }
+    },
+    {
+      "status": 202,
+      "event": "3683ab06-e514-407b-2085-1dffdec20fc4",
+      "detail": {
+        "id": "JV-1a62f2-05",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 354,
+        "sent": 1798476362880
+      }
+    },
+    {
+      "status": 202,
+      "event": "deba2439-6fe7-4edf-e21b-fecf59387de2",
+      "detail": {
+        "id": "JV-1a62f2-06",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 344,
+        "sent": 1798476362896
+      }
+    },
+    {
+      "status": 202,
+      "event": "355c6800-9225-a3a3-58d2-6bac35eb944a",
+      "detail": {
+        "id": "JV-1a62f2-07",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 365,
+        "sent": 1798476362891
+      }
+    },
+    {
+      "status": 202,
+      "event": "300d8892-c7f9-0a19-ce4d-aba210075245",
+      "detail": {
+        "id": "JV-1a62f2-08",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 393,
+        "sent": 1798476362903
+      }
+    },
+    {
+      "status": 202,
+      "event": "b5bad85c-03cd-0df9-df15-c479e69c96d5",
+      "detail": {
+        "id": "JV-1a62f2-09",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 361,
+        "sent": 1798476362849
+      }
+    },
+    {
+      "status": 202,
+      "event": "5e26ec18-44c4-75c2-a050-25fd4048c690",
+      "detail": {
+        "id": "JV-1a62f2-10",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 106,
+        "sent": 1798476362287
+      }
+    },
+    {
+      "status": 202,
+      "event": "d3b10dcb-a662-605c-bb90-575200c48b0e",
+      "detail": {
+        "id": "JV-1a62f2-11",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 91,
+        "sent": 1798476362396
+      }
+    },
+    {
+      "status": 202,
+      "event": "b71b7fc0-a6fb-1896-525f-4a37791af7e1",
+      "detail": {
+        "id": "JV-1a62f2-12",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 95,
+        "sent": 1798476363844
+      }
+    },
+    {
+      "status": 202,
+      "event": "77cf10e7-57e0-0635-e419-e277b96c2524",
+      "detail": {
+        "id": "JV-1a62f2-13",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 104,
+        "sent": 1798476363488
+      }
+    },
+    {
+      "status": 202,
+      "event": "c02a0e7d-403d-d2a4-b1ee-088ffb754413",
+      "detail": {
+        "id": "JV-1a62f2-14",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 97,
+        "sent": 1798476363525
+      }
+    },
+    {
+      "status": 202,
+      "event": "8d797176-eb64-0514-a255-249c074ba9df",
+      "detail": {
+        "id": "JV-1a62f2-15",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 101,
+        "sent": 1798476363529
+      }
+    },
+    {
+      "status": 202,
+      "event": "08e140f4-b610-5daa-9208-482e560790f1",
+      "detail": {
+        "id": "JV-1a62f2-16",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 109,
+        "sent": 1798476363560
+      }
+    },
+    {
+      "status": 202,
+      "event": "22a5a90c-354a-b2e1-f8b4-feffc22ed769",
+      "detail": {
+        "id": "JV-1a62f2-17",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 101,
+        "sent": 1798476363556
+      }
+    },
+    {
+      "status": 202,
+      "event": "198c0a58-a32f-82bf-750c-2db9b98f0cfb",
+      "detail": {
+        "id": "JV-1a62f2-18",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 92,
+        "sent": 1798476363581
+      }
+    },
+    {
+      "status": 202,
+      "event": "37958272-c506-1409-4a09-4d5bdad5f708",
+      "detail": {
+        "id": "JV-1a62f2-19",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 103,
+        "sent": 1798476363608
+      }
+    },
+    {
+      "status": 202,
+      "event": "035b6bdb-bc1d-1a3a-ec0a-49c86bc69eb8",
+      "detail": {
+        "id": "JV-1a62f2-20",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 97,
+        "sent": 1798476363623
+      }
+    },
+    {
+      "status": 202,
+      "event": "248fedbc-2ea4-5787-bbf1-ec3827e3ef7c",
+      "detail": {
+        "id": "JV-1a62f2-21",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 105,
+        "sent": 1798476363626
+      }
+    },
+    {
+      "status": 202,
+      "event": "21515760-353f-4f54-7ae7-0c79c300a8e9",
+      "detail": {
+        "id": "JV-1a62f2-22",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 108,
+        "sent": 1798476363630
+      }
+    },
+    {
+      "status": 202,
+      "event": "220f8b46-f645-f2db-f5e4-d6a839cc70fd",
+      "detail": {
+        "id": "JV-1a62f2-23",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 89,
+        "sent": 1798476363636
+      }
+    },
+    {
+      "status": 202,
+      "event": "0f06f4f1-7ef4-c625-89a2-8156c07c4c81",
+      "detail": {
+        "id": "JV-1a62f2-24",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 90,
+        "sent": 1798476363636
+      }
+    },
+    {
+      "status": 202,
+      "event": "dc63f2da-7b0f-9813-e528-92d6daffab16",
+      "detail": {
+        "id": "JV-1a62f2-25",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 89,
+        "sent": 1798476363652
+      }
+    },
+    {
+      "status": 202,
+      "event": "212f19e2-e39c-8e80-47c9-595944da8e3b",
+      "detail": {
+        "id": "JV-1a62f2-26",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "normal",
+        "parse_us": 100,
+        "sent": 1798476363653
+      }
+    },
+    {
+      "status": 202,
+      "event": "ed9d664c-52a4-f50e-edc5-37899b62ba76",
+      "detail": {
+        "id": "JV-1a62f2-27",
+        "expected": 12000,
+        "posted": 24000,
+        "delta": 12000,
+        "note": "Invoice was posted twice.",
+        "test": "normal",
+        "parse_us": 105,
+        "sent": 1798476363685
+      }
+    },
+    {
+      "status": 202,
+      "event": "31c8a315-1e7d-990a-9334-51d5b568b99a",
+      "detail": {
+        "id": "JV-1a62f2-28",
+        "expected": 12000,
+        "posted": 0,
+        "delta": -12000,
+        "note": "Payment settled after the reporting cutoff.",
+        "test": "normal",
+        "parse_us": 92,
+        "sent": 1798476363707
+      }
+    },
+    {
+      "status": 202,
+      "event": "d966da7f-1b9a-546f-63e8-bcef4307a102",
+      "detail": {
+        "id": "JV-1a62f2-29",
+        "expected": 12000,
+        "posted": 12050,
+        "delta": 50,
+        "note": "Unrecognized fee on the invoice.",
+        "test": "hold",
+        "parse_us": 91,
+        "sent": 1798476363729
+      }
+    }
+  ],
+  "held": {
+    "visible": 1,
+    "completed": 29
+  },
+  "moved": {
+    "Status": "COMPLETED",
+    "ApproximateNumberOfMessagesMoved": 1
+  },
+  "rows": [
+    {
+      "model_ms": 424,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b32924d-69a8f2200193a4f8c97da5b4",
+      "queue_ms": 3092,
+      "delta": 12000,
+      "waits": [
+        44,
+        79
+      ],
+      "sent": 1798476361401,
+      "parse_us": 315,
+      "finish": 1798476366032,
+      "id": "JV-1a62f2-00",
+      "tokens": 37,
+      "request": "09e55572-7f2a-41d3-8df5-fe896a410cf9",
+      "start": 1798476365407
+    },
+    {
+      "model_ms": 306,
+      "label": "OTHER",
+      "trace": "Root=1-6b32924c-c0c1f2b4281f2c9a9e28ab26",
+      "queue_ms": 711,
+      "waits": [],
+      "delta": -12000,
+      "sent": 1798476362801,
+      "parse_us": 354,
+      "finish": 1798476364632,
+      "id": "JV-1a62f2-01",
+      "tokens": 37,
+      "start": 1798476364245,
+      "request": "ce19bd62-5e9f-4c8a-b531-069567eec28e"
+    },
+    {
+      "model_ms": 276,
+      "label": "OTHER",
+      "trace": "Root=1-6b329251-0da1c51baef6bf783bfcaf0b",
+      "queue_ms": 6102,
+      "delta": 50,
+      "waits": [],
+      "sent": 1798476362790,
+      "finish": 1798476370047,
+      "parse_us": 340,
+      "id": "JV-1a62f2-02",
+      "tokens": 37,
+      "request": "72e0260c-74c2-499b-ba46-8d3266f1f302",
+      "start": 1798476369684
+    },
+    {
+      "model_ms": 309,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b32924e-e59972dae04524633078727f",
+      "queue_ms": 3086,
+      "waits": [],
+      "delta": 12000,
+      "sent": 1798476362802,
+      "finish": 1798476367036,
+      "parse_us": 342,
+      "id": "JV-1a62f2-03",
+      "tokens": 37,
+      "request": "dafe1a10-9467-4442-90e9-ef903693ed0e",
+      "start": 1798476366645
+    },
+    {
+      "model_ms": 323,
+      "label": "OTHER",
+      "trace": "Root=1-6b329250-2e00b265e562c3da7dca8ebd",
+      "queue_ms": 4748,
+      "delta": -12000,
+      "waits": [],
+      "sent": 1798476362799,
+      "finish": 1798476368709,
+      "parse_us": 350,
+      "id": "JV-1a62f2-04",
+      "tokens": 37,
+      "request": "691ae1ca-c3bb-4781-8519-d7340c1b3b15",
+      "start": 1798476368305
+    },
+    {
+      "model_ms": 246,
+      "label": "OTHER",
+      "trace": "Root=1-6b329252-7451c9bb6c35f0e49397d3bf",
+      "queue_ms": 6974,
+      "waits": [],
+      "delta": 50,
+      "sent": 1798476362880,
+      "finish": 1798476370966,
+      "parse_us": 354,
+      "id": "JV-1a62f2-05",
+      "tokens": 37,
+      "start": 1798476370630,
+      "request": "cfce4698-bd68-4e52-b818-c770877ea0df"
+    },
+    {
+      "model_ms": 250,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b329252-84aac3b51d5b594c862f5bf0",
+      "queue_ms": 7304,
+      "delta": 12000,
+      "waits": [],
+      "sent": 1798476362896,
+      "parse_us": 344,
+      "finish": 1798476371302,
+      "id": "JV-1a62f2-06",
+      "tokens": 37,
+      "request": "550adb24-d33b-4d35-8537-9f46ce548895",
+      "start": 1798476370966
+    },
+    {
+      "model_ms": 305,
+      "label": "OTHER",
+      "trace": "Root=1-6b329253-61ad306de2ffc6ae0d11f181",
+      "queue_ms": 7524,
+      "waits": [],
+      "delta": -12000,
+      "sent": 1798476362891,
+      "finish": 1798476371606,
+      "parse_us": 365,
+      "id": "JV-1a62f2-07",
+      "tokens": 37,
+      "request": "afdca82c-74b3-4bc5-8737-c90d21dc4258",
+      "start": 1798476371215
+    },
+    {
+      "model_ms": 301,
+      "label": "OTHER",
+      "trace": "Root=1-6b329252-663a671eb10a7bd96c1b7f4d",
+      "queue_ms": 6629,
+      "waits": [],
+      "delta": 50,
+      "sent": 1798476362903,
+      "parse_us": 393,
+      "finish": 1798476370674,
+      "id": "JV-1a62f2-08",
+      "tokens": 37,
+      "request": "dda6b150-61d3-4671-8092-13366ea7ff78",
+      "start": 1798476370284
+    },
+    {
+      "model_ms": 375,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b32924c-89167a9d7741a8deffceafbf",
+      "queue_ms": 1217,
+      "waits": [],
+      "delta": 12000,
+      "sent": 1798476362849,
+      "parse_us": 361,
+      "finish": 1798476365264,
+      "id": "JV-1a62f2-09",
+      "tokens": 37,
+      "request": "ce4e1714-25d0-4349-b6d3-e78a6b87e125",
+      "start": 1798476364823
+    },
+    {
+      "model_ms": 339,
+      "label": "OTHER",
+      "trace": "Root=1-6b32924a-3e0e0774df140548eef66dc3",
+      "queue_ms": 333,
+      "waits": [],
+      "delta": -12000,
+      "sent": 1798476362287,
+      "finish": 1798476363203,
+      "parse_us": 106,
+      "id": "JV-1a62f2-10",
+      "tokens": 37,
+      "request": "c0199cda-3e41-4807-b820-221283ae21e5",
+      "start": 1798476362768
+    },
+    {
+      "model_ms": 297,
+      "label": "OTHER",
+      "trace": "Root=1-6b32924b-339106bb941839ea266e3f92",
+      "queue_ms": 1270,
+      "waits": [],
+      "delta": 50,
+      "sent": 1798476362396,
+      "finish": 1798476364167,
+      "parse_us": 91,
+      "id": "JV-1a62f2-11",
+      "tokens": 37,
+      "start": 1798476363789,
+      "request": "8414f56d-8a50-4bc0-8ae2-7e74a92f3d39"
+    },
+    {
+      "model_ms": 294,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b329254-99534db9acecf59e5fc1b7d2",
+      "queue_ms": 8821,
+      "waits": [],
+      "delta": 12000,
+      "sent": 1798476363844,
+      "finish": 1798476373179,
+      "parse_us": 95,
+      "id": "JV-1a62f2-12",
+      "tokens": 37,
+      "request": "bf9f25a2-2dbb-4003-946b-24c96f21ea34",
+      "start": 1798476372802
+    },
+    {
+      "model_ms": 265,
+      "label": "OTHER",
+      "trace": "Root=1-6b32924e-8492d479b010850494879744",
+      "queue_ms": 2561,
+      "delta": -12000,
+      "waits": [],
+      "sent": 1798476363488,
+      "finish": 1798476366572,
+      "parse_us": 104,
+      "id": "JV-1a62f2-13",
+      "tokens": 37,
+      "request": "a442ab50-9386-4f13-ab75-c117bbf1050c",
+      "start": 1798476366224
+    },
+    {
+      "model_ms": 331,
+      "label": "OTHER",
+      "trace": "Root=1-6b32924d-850027fc31cfb5c3dfb1fdb2",
+      "queue_ms": 2966,
+      "delta": 50,
+      "waits": [],
+      "sent": 1798476363525,
+      "finish": 1798476367171,
+      "parse_us": 97,
+      "id": "JV-1a62f2-14",
+      "tokens": 37,
+      "request": "942b060e-0c47-458b-9dd3-6d49c66f310b",
+      "start": 1798476366621
+    },
+    {
+      "model_ms": 292,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b329252-5da82a27b0f04e634d30f99e",
+      "queue_ms": 6353,
+      "delta": 12000,
+      "waits": [],
+      "sent": 1798476363529,
+      "parse_us": 101,
+      "finish": 1798476370418,
+      "id": "JV-1a62f2-15",
+      "tokens": 37,
+      "request": "650237da-ca05-4b46-a3a0-0fbffc582f88",
+      "start": 1798476370045
+    },
+    {
+      "model_ms": 280,
+      "label": "OTHER",
+      "trace": "Root=1-6b329253-7cc204c7d7115be1d10746f2",
+      "queue_ms": 7860,
+      "delta": -12000,
+      "waits": [],
+      "sent": 1798476363560,
+      "parse_us": 109,
+      "finish": 1798476371907,
+      "id": "JV-1a62f2-16",
+      "tokens": 37,
+      "request": "28935382-e66e-4ea0-9fa6-61da96d7c487",
+      "start": 1798476371544
+    },
+    {
+      "model_ms": 314,
+      "label": "OTHER",
+      "trace": "Root=1-6b32924f-c0eab47af8da679ee07c9f6f",
+      "queue_ms": 3610,
+      "delta": 50,
+      "waits": [],
+      "sent": 1798476363556,
+      "finish": 1798476367662,
+      "parse_us": 101,
+      "id": "JV-1a62f2-17",
+      "tokens": 37,
+      "request": "0e1dfd25-57d2-4369-9254-3d6a9ce34e82",
+      "start": 1798476367281
+    },
+    {
+      "model_ms": 280,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b329255-ecc78d8cdc3b703e155bd9a0",
+      "queue_ms": 9680,
+      "waits": [],
+      "delta": 12000,
+      "sent": 1798476363581,
+      "parse_us": 92,
+      "finish": 1798476373747,
+      "id": "JV-1a62f2-18",
+      "tokens": 37,
+      "start": 1798476373385,
+      "request": "08a5181a-6553-4544-9462-6af354053e47"
+    },
+    {
+      "model_ms": 304,
+      "label": "OTHER",
+      "trace": "Root=1-6b32924f-7f5305ee532c32099298980d",
+      "queue_ms": 4193,
+      "delta": -12000,
+      "waits": [],
+      "sent": 1798476363608,
+      "finish": 1798476368307,
+      "parse_us": 103,
+      "id": "JV-1a62f2-19",
+      "tokens": 37,
+      "request": "90d01491-5d9d-4589-a65c-05ea271e0137",
+      "start": 1798476367921
+    },
+    {
+      "model_ms": 322,
+      "label": "OTHER",
+      "trace": "Root=1-6b329251-b3a01aee7b6c28ccf4250fff",
+      "queue_ms": 5347,
+      "delta": 50,
+      "waits": [],
+      "sent": 1798476363623,
+      "parse_us": 97,
+      "finish": 1798476369507,
+      "id": "JV-1a62f2-20",
+      "tokens": 37,
+      "request": "b6698954-aa79-4e99-93d9-a9751d65d1cd",
+      "start": 1798476369105
+    },
+    {
+      "model_ms": 305,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b329256-bf68d5c9fbff8e2031050bbe",
+      "queue_ms": 10308,
+      "delta": 12000,
+      "waits": [],
+      "sent": 1798476363626,
+      "finish": 1798476374448,
+      "parse_us": 105,
+      "id": "JV-1a62f2-21",
+      "tokens": 37,
+      "start": 1798476374063,
+      "request": "4efd690f-b39d-495b-891f-211c195de9d2"
+    },
+    {
+      "model_ms": 267,
+      "label": "OTHER",
+      "trace": "Root=1-6b329251-3902d99c73b49c8e5583f6ad",
+      "queue_ms": 5688,
+      "delta": -12000,
+      "waits": [],
+      "sent": 1798476363630,
+      "parse_us": 108,
+      "finish": 1798476369793,
+      "id": "JV-1a62f2-22",
+      "tokens": 37,
+      "request": "a0e6799d-3e56-4456-a1c7-b0d91aa66401",
+      "start": 1798476369461
+    },
+    {
+      "model_ms": 288,
+      "label": "OTHER",
+      "trace": "Root=1-6b329256-e432e3b8b779daf6e0542ace",
+      "queue_ms": 10876,
+      "delta": 50,
+      "waits": [],
+      "sent": 1798476363636,
+      "parse_us": 89,
+      "finish": 1798476375050,
+      "id": "JV-1a62f2-23",
+      "tokens": 37,
+      "request": "e6bfc499-dec7-4f9e-9519-55fe5dfd452c",
+      "start": 1798476374677
+    },
+    {
+      "model_ms": 308,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b329254-ae3a1bd2e4f79b3f10c0b663",
+      "queue_ms": 8336,
+      "waits": [],
+      "delta": 12000,
+      "sent": 1798476363636,
+      "finish": 1798476372538,
+      "parse_us": 90,
+      "id": "JV-1a62f2-24",
+      "tokens": 37,
+      "request": "d4a2ec68-18ae-4a00-be10-ca41d5a405e0",
+      "start": 1798476372149
+    },
+    {
+      "model_ms": 291,
+      "label": "OTHER",
+      "trace": "Root=1-6b329250-231448843a714b09299d8a3f",
+      "queue_ms": 4709,
+      "delta": -12000,
+      "waits": [],
+      "sent": 1798476363652,
+      "parse_us": 89,
+      "finish": 1798476368871,
+      "id": "JV-1a62f2-25",
+      "tokens": 37,
+      "request": "f5cbe75f-1e52-4bf7-8489-25f9141113f3",
+      "start": 1798476368499
+    },
+    {
+      "model_ms": 249,
+      "label": "OTHER",
+      "trace": "Root=1-6b329251-cb23943ec944493ffbb8e736",
+      "queue_ms": 5253,
+      "waits": [],
+      "delta": 50,
+      "sent": 1798476363653,
+      "finish": 1798476369370,
+      "parse_us": 100,
+      "id": "JV-1a62f2-26",
+      "tokens": 37,
+      "request": "f5124ac3-ff6a-497e-90b3-f9fe7820d1da",
+      "start": 1798476369040
+    },
+    {
+      "model_ms": 283,
+      "label": "DUPLICATE",
+      "trace": "Root=1-6b329253-800d1642237833333c42ebf3",
+      "queue_ms": 8043,
+      "delta": 12000,
+      "waits": [],
+      "sent": 1798476363685,
+      "finish": 1798476372210,
+      "parse_us": 105,
+      "id": "JV-1a62f2-27",
+      "tokens": 37,
+      "request": "46f51c0d-785c-4eac-a1e3-1ee682247285",
+      "start": 1798476371850
+    },
+    {
+      "model_ms": 301,
+      "label": "OTHER",
+      "trace": "Root=1-6b329257-98ed63f1b2e486a1e20defa4",
+      "queue_ms": 11475,
+      "delta": -12000,
+      "waits": [],
+      "sent": 1798476363707,
+      "finish": 1798476375667,
+      "parse_us": 92,
+      "id": "JV-1a62f2-28",
+      "tokens": 37,
+      "start": 1798476375281,
+      "request": "cf8713a8-1957-4fdd-8e51-9839534d47bb"
+    },
+    {
+      "model_ms": 275,
+      "label": "OTHER",
+      "trace": "Root=1-6b329316-d1f930e5b4e11c85d342b82e",
+      "queue_ms": 76,
+      "waits": [],
+      "delta": 50,
+      "sent": 1798476363729,
+      "finish": 1798476567348,
+      "parse_us": 91,
+      "id": "JV-1a62f2-29",
+      "tokens": 37,
+      "request": "6394e81d-44c0-4a30-81b7-f94e45601f37",
+      "start": 1798476566982
+    }
+  ],
+  "failures": [
+    {
+      "kind": "held",
+      "id": "JV-1a62f2-29",
+      "receive": "1"
+    },
+    {
+      "kind": "held",
+      "id": "JV-1a62f2-29",
+      "receive": "2"
+    }
+  ],
+  "logged": 30,
+  "traces": [
+    {
+      "id": "1-6b329252-84aac3b51d5b594c862f5bf0",
+      "ms": 408,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329250-231448843a714b09299d8a3f",
+      "ms": 405,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329250-2e00b265e562c3da7dca8ebd",
+      "ms": 452,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b32924e-8492d479b010850494879744",
+      "ms": 398,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329253-7cc204c7d7115be1d10746f2",
+      "ms": 408,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329251-3902d99c73b49c8e5583f6ad",
+      "ms": 366,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329253-800d1642237833333c42ebf3",
+      "ms": 386,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329251-0da1c51baef6bf783bfcaf0b",
+      "ms": 397,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b32924f-7f5305ee532c32099298980d",
+      "ms": 427,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b32924b-339106bb941839ea266e3f92",
+      "ms": 430,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329253-61ad306de2ffc6ae0d11f181",
+      "ms": 421,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329257-98ed63f1b2e486a1e20defa4",
+      "ms": 416,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b32924e-e59972dae04524633078727f",
+      "ms": 432,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b32924a-3e0e0774df140548eef66dc3",
+      "ms": 750,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b32924f-c0eab47af8da679ee07c9f6f",
+      "ms": 423,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329256-bf68d5c9fbff8e2031050bbe",
+      "ms": 418,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329252-5da82a27b0f04e634d30f99e",
+      "ms": 408,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329252-663a671eb10a7bd96c1b7f4d",
+      "ms": 425,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329316-d1f930e5b4e11c85d342b82e",
+      "ms": 423,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b32924d-69a8f2200193a4f8c97da5b4",
+      "ms": 671,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b32924c-89167a9d7741a8deffceafbf",
+      "ms": 481,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329256-e432e3b8b779daf6e0542ace",
+      "ms": 398,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b32924c-c0c1f2b4281f2c9a9e28ab26",
+      "ms": 422,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329251-cb23943ec944493ffbb8e736",
+      "ms": 369,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329254-ae3a1bd2e4f79b3f10c0b663",
+      "ms": 413,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329251-b3a01aee7b6c28ccf4250fff",
+      "ms": 436,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b32924d-850027fc31cfb5c3dfb1fdb2",
+      "ms": 1747,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    },
+    {
+      "id": "1-6b329255-ecc78d8cdc3b703e155bd9a0",
+      "ms": 406,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329252-7451c9bb6c35f0e49397d3bf",
+      "ms": 367,
+      "services": [
+        "AWS::Lambda::Function",
+        "AWS::Lambda"
+      ]
+    },
+    {
+      "id": "1-6b329254-99534db9acecf59e5fc1b7d2",
+      "ms": 420,
+      "services": [
+        "AWS::Lambda",
+        "AWS::Lambda::Function"
+      ]
+    }
+  ],
+  "queues": {
+    "Queue": [
+      0,
+      0
+    ],
+    "DLQ": [
+      0,
+      0
+    ]
+  }
+}
