@@ -1,4 +1,4 @@
-# Integração privada com Amazon Bedrock, AWS PrivateLink e Amazon SQS
+# Hands-on | Integração privada com Amazon Bedrock, AWS PrivateLink e Amazon SQS
 
 [English](README.md) · **LegacyBridge** · AIP-C01 · Task 2.3 · Skill 2.3.1
 
