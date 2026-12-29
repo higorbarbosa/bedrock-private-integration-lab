@@ -64,6 +64,15 @@ flowchart LR
 - Permission to create and remove the resources in [stack.py](stack.py), including VPC endpoints, IAM roles and role passing. The operator also needs Lambda invocation, EC2 security group changes, DynamoDB access, SQS redrive, CloudWatch Logs and X-Ray reads.
 - Allow 45–60 minutes plus network cleanup. Budget roughly US$1 for one short run. Interface endpoint hours are rounded up per AZ. Leaving the stack running costs money.
 
+#### Explore the project
+
+📂 **bedrock-private-integration-lab/**<br>
+├─ 📄 [`stack.py`](stack.py) — defines private networking<br>
+├─ 📄 [`code/adapter.py`](code/adapter.py) — adapts ERP events<br>
+└─ 📄 [`code/worker.py`](code/worker.py) — processes queued work
+
+☁️ **What gets created** · `lab.py deploy` — EventBridge routes events to SQS. Lambda processes them through private endpoints in a VPC. DynamoDB stores results and a DLQ isolates failed messages.
+
 **Offline option** · Clone locally and run `python3 dashboard.py`. Open `legacybridge.html` in a browser. The screenshots below use this local replay of [sample.json](sample.json) alongside live CloudShell output. No AWS credentials are needed for replay.
 
 ## Hands-on
@@ -75,6 +84,12 @@ Select Northern Virginia in the AWS console and open CloudShell from the top bar
 ```bash
 git clone https://github.com/higorbarbosa/bedrock-private-integration-lab.git lb231
 cd lb231
+ls -1
+```
+
+Check that the listing includes `stack.py`. If it’s missing, check your directory with `pwd` before continuing.
+
+```bash
 python3 -u lab.py deploy
 python3 lab.py inventory
 ```

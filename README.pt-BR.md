@@ -64,6 +64,15 @@ flowchart LR
 - Permissões para criar e excluir os recursos de [stack.py](stack.py), inclusive endpoints de VPC e funções IAM com PassRole. Você também precisa invocar Lambda, alterar regras de segurança, acessar o DynamoDB, iniciar o redrive no SQS e consultar CloudWatch Logs e X-Ray.
 - Reserve de 45 a 60 minutos mais a limpeza de rede. Estime US$ 1 para uma execução curta. O endpoint de interface cobra por zona e arredonda frações de hora para cima. Deixar a stack ativa gera cobrança.
 
+#### Conhecendo a estrutura do projeto
+
+📂 **bedrock-private-integration-lab/**<br>
+├─ 📄 [`stack.py`](stack.py) — define a rede privada<br>
+├─ 📄 [`code/adapter.py`](code/adapter.py) — adapta eventos do ERP<br>
+└─ 📄 [`code/worker.py`](code/worker.py) — processa mensagens da fila
+
+☁️ **O que será criado** · `lab.py deploy` — O EventBridge envia eventos ao SQS. A Lambda processa as mensagens com endpoints privados na VPC. O DynamoDB guarda resultados e uma DLQ isola falhas.
+
 **Opção offline** · Clone o projeto no computador, execute `python3 dashboard.py` e abra `legacybridge.html` no navegador. As imagens combinam esse painel local, gerado com [sample.json](sample.json), e capturas do CloudShell. Para explorar os dados gravados, você dispensa credenciais AWS.
 
 ## Passo a passo
@@ -75,6 +84,12 @@ No console AWS, selecione Norte da Virgínia e abra o CloudShell na barra superi
 ```bash
 git clone https://github.com/higorbarbosa/bedrock-private-integration-lab.git lb231
 cd lb231
+ls -1
+```
+
+Confira se a listagem inclui `stack.py`. Se faltar, confira a pasta com `pwd` antes de continuar.
+
+```bash
 python3 -u lab.py deploy
 python3 lab.py inventory
 ```
