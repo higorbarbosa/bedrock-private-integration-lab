@@ -4,11 +4,13 @@
 
 An enterprise application can be a good candidate for generative AI even when its interface has barely changed in years. Before picking a model, decide where to translate the existing messages, how long the caller should wait and which network paths the consumer can use.
 
-## The use case
+## Meet LegacyBridge
 
-At month-end, finance compares expected and posted amounts. The ERP already exports the difference as two amounts and a short note in XML. A zero posting might mean the payment cleared after cutoff. The amounts alone can’t tell you that.
+LegacyBridge helps the finance team investigate month-end discrepancies without changing its ERP. The application reads the existing XML export, calculates the difference between expected and posted amounts and uses Nova Micro to classify the accompanying note.
 
-We’ll keep the arithmetic in code and ask Amazon Nova Micro to classify the note for review. The ERP gets a receipt while a queue absorbs the burst. No classification changes the ledger. You’ll break the private connection, repair it and then recover a failed entry without resending the other 29.
+Does a zero posting mean the customer never paid? The payment might have cleared after cutoff. The note helps the team decide what to investigate. The application leaves the ledger untouched.
+
+We’ll simulate the ERP in CloudShell and send 30 records. After interrupting and restoring the private connection, you’ll recover just the failed record. A local dashboard lets you review the recorded results.
 
 ![The offline dashboard opens on the recorded run.](images/shot1.png)
 
@@ -71,7 +73,9 @@ flowchart LR
 ├─ 📄 [`code/adapter.py`](code/adapter.py) — adapts ERP events<br>
 └─ 📄 [`code/worker.py`](code/worker.py) — processes queued work
 
-☁️ **What gets created** · `lab.py deploy` — EventBridge routes events to SQS. Lambda processes them through private endpoints in a VPC. DynamoDB stores results and a DLQ isolates failed messages.
+☁️ **What will we create on AWS?**
+
+Deployment starts with `lab.py deploy`. EventBridge routes events to SQS. Lambda processes them through private endpoints in a VPC. DynamoDB stores results and a DLQ isolates failed messages.
 
 **Offline option** · Clone locally and run `python3 dashboard.py`. Open `legacybridge.html` in a browser. The screenshots below use this local replay of [sample.json](sample.json) alongside live CloudShell output. No AWS credentials are needed for replay.
 

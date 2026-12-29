@@ -4,11 +4,13 @@
 
 Um sistema pode ganhar recursos de IA generativa mesmo que sua interface seja a mesma há anos. Antes de escolher o modelo, vale decidir onde traduzir as mensagens, quanto tempo o sistema de origem precisa esperar e por qual rede o consumidor vai acessar o modelo.
 
-## O caso de uso
+## Conhecendo o LegacyBridge
 
-No fechamento do mês, a equipe financeira confere o valor previsto e o contabilizado. O ERP já exporta esses dois valores e uma observação em XML. Um lançamento zerado pode indicar que o pagamento entrou depois do fechamento. Só pelos números, fica difícil saber.
+O LegacyBridge ajuda a equipe financeira a investigar diferenças no fechamento do mês sem mudar o ERP. A aplicação recebe o XML que o sistema já exporta, calcula a diferença entre o valor previsto e o lançado e usa o Nova Micro para classificar a observação que acompanha o registro.
 
-Vamos calcular a diferença em código e pedir ao Amazon Nova Micro que classifique a observação para a equipe revisar. O ERP recebe um protocolo enquanto a fila absorve o pico. A classificação não altera o saldo. Você vai interromper e restaurar a conexão privada e recuperar um lançamento com falha sem reenviar os outros 29.
+Um lançamento de valor zero significa que o cliente não pagou? Talvez o pagamento tenha sido compensado depois do fechamento. A observação ajuda a decidir o que investigar, mas a aplicação não altera o livro contábil.
+
+Vamos simular o ERP no CloudShell e enviar 30 registros. Depois de interromper e restaurar a conexão privada, você vai recuperar apenas o registro que falhou. O painel local reproduz os resultados para facilitar a conferência.
 
 ![O painel local abre com os dados da execução registrada.](images/shot1.png)
 
@@ -71,7 +73,9 @@ flowchart LR
 ├─ 📄 [`code/adapter.py`](code/adapter.py) — adapta eventos do ERP<br>
 └─ 📄 [`code/worker.py`](code/worker.py) — processa mensagens da fila
 
-☁️ **O que será criado** · `lab.py deploy` — O EventBridge envia eventos ao SQS. A Lambda processa as mensagens com endpoints privados na VPC. O DynamoDB guarda resultados e uma DLQ isola falhas.
+☁️ **O que vamos criar na AWS?**
+
+A implantação começa com `lab.py deploy`. O EventBridge envia eventos ao SQS. A Lambda processa as mensagens com endpoints privados na VPC. O DynamoDB guarda resultados e uma DLQ isola falhas.
 
 **Opção offline** · Clone o projeto no computador, execute `python3 dashboard.py` e abra `legacybridge.html` no navegador. As imagens combinam esse painel local, gerado com [sample.json](sample.json), e capturas do CloudShell. Para explorar os dados gravados, você dispensa credenciais AWS.
 
